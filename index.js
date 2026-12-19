@@ -6,7 +6,7 @@ const app = express();
 const PORT = process.env.PORT || 3000;
 
 app.get('/health', (req, res) => {
-  res.json({ status: 'ok', version: process.env.VERSION || 'v1' });
+  res.json({ status: 'ok', version: process.env.VERSION || 'v2' });
 });
 
 app.listen(PORT, (err) => {
