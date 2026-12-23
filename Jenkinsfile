@@ -1,5 +1,5 @@
 pipeline {
-agent { docker { image 'node:20' } }
+    agent any
 
     triggers {
         pollSCM('H/1 * * * *')
